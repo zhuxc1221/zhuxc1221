@@ -17,12 +17,12 @@ I build automation plugins and AI agents for routine system checks, incident tri
 
 ### Recent updates
 
-- **Dec 9, 2026** · Published [All to All](https://github.com/zhuxc1221/all-to-all), a file conversion skill for Claude Code, GitHub Copilot in VS Code, and Codex.
+- **Dec 9, 2026** · Released [All to All](https://github.com/zhuxc1221/all-to-all) under the [MIT License](https://github.com/zhuxc1221/all-to-all/blob/main/LICENSE). The file conversion skill works with Claude Code, GitHub Copilot in VS Code, and Codex.
 - **Nov 6, 2026** · [Network Ops](https://github.com/zhuxc1221/network-ops) went open source under MIT.
 - **Nov 6, 2026** · [DuoStatus v0.8.0](https://github.com/zhuxc1221/DuoStatus/releases/tag/v0.8.0) added launch at login, a native permission prompt, and a drag-to-install DMG.
 - **Nov 5, 2026** · [DuoStatus v0.7.0](https://github.com/zhuxc1221/DuoStatus/releases/tag/v0.7.0) redesigned the app window and icon, and refined the menu bar layout.
 
-### Selected projects
+### Open-source tools
 
 <p>
   <a href="https://github.com/zhuxc1221/DuoStatus"><img src="assets/duostatus-icon.png" align="left" width="54" height="54" alt=""></a>
